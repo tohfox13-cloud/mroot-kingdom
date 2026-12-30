@@ -8,3 +8,6 @@ Static landing pages for M-ROOT KINGDOM (إم روت كينجدوم لتطوير
 - `assets/illustration.jpg` the illustration used on both pages
 
 Published with GitHub Pages. No secrets, no `.env`, no tracking.
+
+
+Live at https://tohfox13-cloud.github.io/mroot-kingdom/
